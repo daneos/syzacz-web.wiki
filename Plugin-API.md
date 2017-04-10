@@ -1,5 +1,3 @@
-## Core API  
-
 ## Plugin API
 Plugin jest dostępny jako moduł:  
 `from syzaczweb.plugins import some_plugin`   
