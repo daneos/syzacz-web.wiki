@@ -20,8 +20,8 @@ Pierwszy `%s` zostanie zatąpiony adresem bazowym aplikacji, drugi `%s` wyrażen
 
 Funkcja callback musi przyjmować przynajmniej 2 parametry:
 * request [Django HttpRequest](https://docs.djangoproject.com/en/1.10/ref/request-response/#httprequest-objects)
-* sessid (string, ID sesji, musi być jako keyword argument)
-oraz wszystkie inne parametry zdefiniowane w adresie URL.
+* sessid (string, ID sesji, musi być jako keyword argument)  
+oraz wszystkie inne parametry zdefiniowane w adresie URL.  
 Powinna zwracać wynik w formacie JSON lub Pythonowego słownika (do ustalenia).  
 
 Prawdopodobnie potrzebna będzie jeszcze jakaś funkcja inicjująca moduł, ale to się zobaczy na etapie implementacji.
