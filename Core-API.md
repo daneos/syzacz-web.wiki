@@ -1,0 +1,8 @@
+## Core API
+Serwer udostępnia następujące funkcje:  
+* `bool validate_sessid(str)` - sprawdza, czy sesja jest prawidłowa
+* `Model getModel(str)` - zwraca model [Django Model](https://docs.djangoproject.com/en/1.10/ref/models/instances/#django.db.models.Model) służący do manipulacji danymi w MySQLu
+* `obj get_object_or_404(Model, **kwargs)` - skrót służacy do pobierania obiektów z bazy danych (jako kwargs podajemy po czym chcemy filtrować np `get_object_or_404(User, uid=<user_id>)`)  
+
+Do tego dojdą jeszcze funkcje do manipulacji danymi w LDAPie.  
+Lista rzeczy udostępnianych przez Core będzie rozbudowywana w zależności od potrzeb.
