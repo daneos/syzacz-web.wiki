@@ -1,6 +1,14 @@
 ## Plugin API
 Plugin jest dostępny jako moduł:  
-`from syzaczweb.plugins import some_plugin`   
+`from syzaczweb.plugins import some_plugin`     
+Inicjalizacja pluginu:  
+`some_plugin.init(env)`  
+Zmienna `env` to słownik zawierający wszystkie funkcje prekazane do pluginu przez Core w formacie:
+```
+{
+    "nazwa_funkcji": <wskaźnik>
+}
+```
 Pobranie listy URLi:  
 `urls = some_plugin.urls()`  
 Lista adresów powinna mieć format:  
@@ -21,6 +29,4 @@ Funkcja callback musi przyjmować przynajmniej 2 parametry:
 * sessid (string, ID sesji, musi być jako keyword argument)  
 
 oraz wszystkie inne parametry zdefiniowane w adresie URL.  
-Powinna zwracać wynik w formacie JSON lub Pythonowego słownika (do ustalenia).  
-
-Prawdopodobnie potrzebna będzie jeszcze jakaś funkcja inicjująca moduł, ale to się zobaczy na etapie implementacji.
+Powinna zwracać wynik w formacie Pythonowego słownika.  
