@@ -1,8 +1,8 @@
-## Plugin API
 Plugin jest dostępny jako moduł:  
 `from syzaczweb.plugins import some_plugin`     
 Inicjalizacja pluginu:  
 `some_plugin.init(env)`  
+Funkcja `init` powinna zwracać wersję pluginu w postaci krotki z trzema wartościami `int`, np. `(1,0,2)`.
 Zmienna `env` to słownik zawierający wszystkie funkcje prekazane do pluginu przez Core w formacie:
 ```
 {
@@ -30,5 +30,3 @@ Funkcja callback musi przyjmować przynajmniej 2 parametry:
 
 oraz wszystkie inne parametry zdefiniowane w adresie URL.  
 Powinna zwracać wynik w formacie Pythonowego słownika.  
-  
-Plugin musi udostępniać funkcję `version()` zwracającą krotkę z trzema wartościami `int`, np. `(1,0,2)`.
