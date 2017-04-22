@@ -1,4 +1,3 @@
-## Core API
 Serwer udostępnia następujące funkcje:  
 * `bool validate_sessid(str)` - sprawdza, czy sesja jest prawidłowa
 * `Model getModel(str)` - zwraca model [Django Model](https://docs.djangoproject.com/en/1.10/ref/models/instances/#django.db.models.Model) służący do manipulacji danymi w MySQLu
