@@ -30,3 +30,5 @@ Funkcja callback musi przyjmować przynajmniej 2 parametry:
 
 oraz wszystkie inne parametry zdefiniowane w adresie URL.  
 Powinna zwracać wynik w formacie Pythonowego słownika.  
+  
+Plugin musi udostępniać funkcję `version()` zwracającą krotkę z trzema wartościami `int`, np. `(1,0,2)`.
