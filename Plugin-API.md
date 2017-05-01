@@ -14,19 +14,18 @@ Pobranie listy URLi:
 Lista adresów powinna mieć format:  
 ```
 [
-    "%s/funkcja/%s/...",      # adres url (wyrażenie regularne)
+    "%s/funkcja/...",         # adres url (wyrażenie regularne)
     "funkcja",                # nazwa funkcji callback w module
     "template"                # ścieżka do HTML template dla danej funkcji (jeśli nie ma to None)
 ]
 ```
 Ogólny format adresu URL wewnątrz aplikacji:  
-`%s/<funkcja>/%s/<ścieżka>/<parametry>`  
-Pierwszy `%s` zostanie zatąpiony adresem bazowym aplikacji, drugi `%s` wyrażeniem regularnym łapiącym ID sesji.
+`%s/<funkcja>/<ścieżka>/<parametry>`  
+`%s` zostanie zatąpiony adresem bazowym aplikacji.
 `<funkcja>` to dowolna nazwa funkcji pluginu. `<ścieżka>` i `<parametry>` są do wykorzystania przez plugin.  
 
-Funkcja callback musi przyjmować przynajmniej 2 parametry:
-* request [Django HttpRequest](https://docs.djangoproject.com/en/1.10/ref/request-response/#httprequest-objects)
-* sessid (string, ID sesji, musi być jako keyword argument)  
+Funkcja callback musi przyjmować przynajmniej 1 parametr:
+* request [Django HttpRequest](https://docs.djangoproject.com/en/1.10/ref/request-response/#httprequest-objects) 
 
 oraz wszystkie inne parametry zdefiniowane w adresie URL.  
 Powinna zwracać wynik w formacie Pythonowego słownika.  
