@@ -2,7 +2,7 @@ Plugin jest dostępny jako moduł:
 `from syzaczweb.plugins import some_plugin`     
 Inicjalizacja pluginu:  
 `ver = some_plugin.init(env)`  
-Funkcja `init` powinna zwracać wersję pluginu w postaci krotki z trzema wartościami `int`, np. `(1,0,2)`.  
+Funkcja `init` powinna zwracać wersję pluginu w postaci obiektu `core.version.Version`.  
 Zmienna `env` to słownik zawierający wszystkie funkcje prekazane do pluginu przez Core w formacie:
 ```
 {
